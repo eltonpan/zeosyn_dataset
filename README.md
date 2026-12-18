@@ -14,7 +14,7 @@ Elton Pan,† Soonhyoung Kwon,‡ Zach Jensen,† Mingrou Xie,‡ Rafael Gomez-B
 
 <p align="center">
   <a href="/LICENSE">
-      <img alt="license" src="https://img.shields.io/badge/license-MIT-green" />
+      <img alt="license" src="https://img.shields.io/badge/license-CC%20BY--NC--ND%204.0-lightgrey" />
   </a>
 
   <a href="https://colab.research.google.com/drive/1pIdzgTtcXFj7JGqIAyhQLl41j4ksE11E?usp=sharing">
@@ -154,6 +154,14 @@ If you use this dataset or code, please cite this paper:
 
 ## 6) Contact
 If you have any questions, please contact us at [elsao@mit.edu](mailto:elsao@mit.edu).
+
+## License
+
+Copyright © 2023 Elton Pan
+
+Except where otherwise indicated, ZeoSyn is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/). See [LICENSE](LICENSE) for the full terms.
+
+Third-party material retains its original terms. See [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## To-do:
 - [ ] Test conda installation on non-Linux systems
